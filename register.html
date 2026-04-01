@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register as Donor — SBDEN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#0a0a0a;color:white;min-height:100vh;}
+
+    /* NAVBAR */
+    .navbar{position:fixed;top:0;width:100%;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:18px 60px;background:rgba(10,10,10,0.55);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,0.08);}
+    .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:white;font-size:22px;font-weight:700;}
+    .nav-logo span{color:#ff3b3b;}
+    .nav-links{display:flex;gap:35px;}
+    .nav-links a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:15px;font-weight:500;transition:color 0.2s;}
+    .nav-links a:hover{color:#ff3b3b;}
+    .nav-cta{background:#ff3b3b;color:white!important;padding:10px 24px;border-radius:50px;font-weight:600!important;box-shadow:0 0 20px rgba(255,59,59,0.4);}
+
+    /* PAGE HERO */
+    .page-hero{padding:140px 20px 60px;text-align:center;background:radial-gradient(ellipse at 50% 0%, #2a0000 0%, #0a0a0a 65%);}
+    .page-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,59,59,0.15);border:1px solid rgba(255,59,59,0.35);color:#ff7070;padding:8px 20px;border-radius:50px;font-size:13px;font-weight:600;letter-spacing:1px;margin-bottom:20px;text-transform:uppercase;}
+    .page-hero h1{font-size:clamp(28px,5vw,52px);font-weight:900;margin-bottom:12px;}
+    .page-hero h1 span{background:linear-gradient(90deg,#ff3b3b,#ff8c8c);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .page-hero p{color:rgba(255,255,255,0.5);font-size:16px;}
+
+    /* FORM CARD */
+    .form-wrap{max-width:560px;margin:0 auto 80px;padding:0 20px;}
+    .form-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:24px;padding:44px 40px;}
+    .form-group{margin-bottom:20px;}
+    .form-group label{display:block;margin-bottom:8px;font-size:14px;font-weight:600;color:rgba(255,255,255,0.75);}
+    .form-group input,.form-group select{width:100%;padding:13px 18px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;color:white;font-size:15px;font-family:'Poppins',sans-serif;transition:border-color 0.2s,box-shadow 0.2s;}
+    .form-group input::placeholder{color:rgba(255,255,255,0.25);}
+    .form-group select option{background:#1a1a1a;color:white;}
+    .form-group input:focus,.form-group select:focus{outline:none;border-color:#ff3b3b;box-shadow:0 0 0 3px rgba(255,59,59,0.15);}
+    .input-icon{position:relative;}
+    .input-icon i{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:rgba(255,59,59,0.6);font-size:15px;}
+    .input-icon input,.input-icon select{padding-left:44px;}
+    .btn-submit{width:100%;padding:15px;background:linear-gradient(135deg,#ff3b3b,#c0392b);color:white;border:none;border-radius:12px;font-size:16px;font-weight:700;font-family:'Poppins',sans-serif;cursor:pointer;box-shadow:0 8px 30px rgba(255,59,59,0.35);transition:transform 0.2s,box-shadow 0.2s;margin-top:8px;}
+    .btn-submit:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(255,59,59,0.55);}
+    .msg{text-align:center;margin-top:18px;font-weight:600;font-size:15px;color:#4ade80;padding:12px;border-radius:10px;background:rgba(74,222,128,0.08);display:none;}
+    .msg.show{display:block;}
+    .msg.error{color:#ff7070;background:rgba(255,59,59,0.08);}
+
+    /* FOOTER */
+    .footer{background:#050505;border-top:1px solid rgba(255,255,255,0.06);padding:30px 40px;text-align:center;}
+    .footer-logo{font-size:20px;font-weight:800;color:white;margin-bottom:8px;}
+    .footer-logo span{color:#ff3b3b;}
+    .footer p{color:rgba(255,255,255,0.25);font-size:13px;}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-logo" href="index.html"><i class="fa-solid fa-droplet" style="color:#ff3b3b;"></i> SB<span>DEN</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="donate.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="emergency-list.html">🚨 Requests</a>
+    <a href="register.html" class="nav-cta">Donate Blood</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-badge"><i class="fa-solid fa-droplet"></i> Join the Network</div>
+  <h1>Register as a <span>Blood Donor</span></h1>
+  <p>Your name will appear in our donor list once you register.</p>
+</div>
+
+<div class="form-wrap">
+  <div class="form-card">
+    <form id="registerForm" onsubmit="handleRegister(event)">
+      <div class="form-group">
+        <label>Full Name</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" id="name" placeholder="Enter your full name"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Age</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-cake-candles"></i>
+          <input type="number" id="age" placeholder="Enter your age" min="18" max="65"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Blood Group</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-droplet"></i>
+          <select id="blood">
+            <option value="">-- Select Blood Group --</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-phone"></i>
+          <input type="tel" id="phone" placeholder="Enter your phone number"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>City</label>
+        <div class="input-icon">
+          <i class="fa-solid fa-location-dot"></i>
+          <input type="text" id="city" placeholder="Enter your city"/>
+        </div>
+      </div>
+      <button type="submit" class="btn-submit"><i class="fa-solid fa-heart-pulse"></i> &nbsp;Register Now</button>
+      <p id="registerMsg" class="msg"></p>
+    </form>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-logo">SB<span>DEN</span></div>
+  <p>© 2024 Smart Blood Donation & Emergency Network — Every drop saves a life 🩸</p>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  function showMsg(id, text, isError=false){
+    const el=document.getElementById(id);
+    el.textContent=text;
+    el.className='msg show'+(isError?' error':'');
+  }
+</script>
+</body>
+</html>
